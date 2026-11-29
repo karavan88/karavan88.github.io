@@ -34,7 +34,7 @@ Current projects on non-cognitive skills, education and labor market outcomes. P
 
 4.  **Returns to non-cognitive skills in PIAAC Cycle 2: a causal mediation study**\
     [Avanesian, G.]{.pub-authors} [PIAAC Cycle 2]{.pub-venue}\
-    [Code](https://github.com/karavan88/LM-NonCognSkills-PIAAC){.pub-link}
+    [Slides (HTML, in Russian)](ncs-wages-piaac-slides.html){.pub-link} [Code](https://github.com/karavan88/LM-NonCognSkills-PIAAC){.pub-link}
 
 5.  **Are non-cognitive skills rewarded with job satisfaction net of pay?**\
     [Avanesian, G.]{.pub-authors} [PIAAC Cycle 2, 23 countries]{.pub-venue}\
