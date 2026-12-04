@@ -32,7 +32,7 @@ Current projects on non-cognitive skills, education and labor market outcomes. P
     [Avanesian, G.]{.pub-authors} [RLMS-HSE 2017–2025]{.pub-venue}\
     [Code](https://github.com/karavan88/happiness-premium-rlms){.pub-link}
 
-4.  **Returns to non-cognitive skills in PIAAC Cycle 2: a causal mediation study**\
+4.  **Where do the returns to non-cognitive skills arise? Education, job allocation, and wage differences across high-income countries**\
     [Avanesian, G.]{.pub-authors} [PIAAC Cycle 2]{.pub-venue}\
     [Slides (HTML, in Russian)](ncs-wages-piaac-slides.html){.pub-link} [Code](https://github.com/karavan88/LM-NonCognSkills-PIAAC){.pub-link}
 
